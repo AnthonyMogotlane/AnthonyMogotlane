@@ -14,10 +14,10 @@
 
 Full Stack Developer with hands-on experience building web applications. I enjoy creating user-friendly solutions, learning new technologies, and contributing to meaningful projects.
 
-- 🌱 I’m currently learning: **Cloud computing, AWS, and Generative AI**
-- 💬 Ask me about: **Full-Stack web development**,
+- 🌱 I’m currently learning: **AI & Cloud Development**
+- 💬 Ask me about: **Full-Stack development**,
 - 📫 How to reach me: <a href="https://www.linkedin.com/in/anthonymogotlane/">LinkedIn</a>
-- ⚡ Fun fact: **I’m always up for learning something new — from code to cloud!**
+- ⚡ Fun fact: **I’m always up for learning something new - from code to cloud!**
 
 ---
 
